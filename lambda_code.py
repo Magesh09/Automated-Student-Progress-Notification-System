@@ -7,7 +7,7 @@ dynamodb = boto3.resource('dynamodb')
 ses = boto3.client('ses', region_name='us-east-1')  # Your SES region
 sns = boto3.client('sns')
 table = dynamodb.Table('student_scores')  # Your DynamoDB table name
-sns_topic_arn = 'arn:aws:sns:us-east-1:007034119270:student-performance-reports'  # Your SNS topic ARN
+sns_topic_arn = 'arn:aws:sns:us-east-1:YOUR_ACCOUNT_ID:student-performance-reports'  # Your SNS topic ARN
 SENDER_EMAIL = 'mageshnarayanaswamy5@gmail.com'  # Your verified SES email
 
 def lambda_handler(event, context):
